@@ -77,7 +77,6 @@ def display_report(report):
         )
     )
 
-    # Suggested fix
     console.print(
         Panel(
             Text(report.suggested_fix),
